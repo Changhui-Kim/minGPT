@@ -16,6 +16,8 @@ class TestHuggingFaceImport(unittest.TestCase):
         device = 'cuda' if torch.cuda.is_available() else 'cpu'
         prompt = "Hello!!!!!!!!!? 🤗, my dog is a little"
 
+        # test modification for git
+
         # create a minGPT and a huggingface/transformers model
         model = GPT.from_pretrained(model_type)
         model_hf = GPT2LMHeadModel.from_pretrained(model_type) # init a HF model too
